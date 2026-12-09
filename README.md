@@ -45,8 +45,5 @@ python movie_booking.py
 - User Input
 - List Append Method
 
-## 🎯 Learning Outcome
-This project helped me understand how to store and manage booking details using Python dictionaries and lists. It also improved my understanding of loops, conditional statements, and basic program logic.
-
 ## 👩‍💻 Author
 **Riddhi Deshmukh**
