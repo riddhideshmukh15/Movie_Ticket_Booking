@@ -1,83 +1,52 @@
 # 🎬 Movie Ticket Booking System
 
-A simple **Movie Ticket Booking System** built using Python.
-This beginner-friendly project allows users to select a movie, enter the number of tickets, and calculate the total ticket price.
+## 📌 About the Project
+The Movie Ticket Booking System is a beginner-friendly Python project that allows users to select movies, book tickets, calculate the total price, and view their booking history.
+
+It uses basic Python concepts such as dictionaries, lists, loops, conditional statements, and user input.
 
 ## ✨ Features
+- Display available movies with ticket prices.
+- Select a movie for booking.
+- Enter customer name.
+- Enter the number of tickets.
+- Automatically calculate the total ticket price.
+- Display booking details.
+- View previous booking history.
+- Exit the program.
 
-* 🎥 View available movies
-* 🎟️ Select a movie
-* 👤 Enter customer name
-* 🔢 Enter number of tickets
-* 💰 Automatically calculate total price
-* ✅ Display booking details
-* 🚪 Exit the program
+## 🎥 Available Movies
+
+| Movie Name | Ticket Price |
+|---|---:|
+| Alpha | ₹250 |
+| Dhurandhar | ₹200 |
+| Spiderman: Brand New Day | ₹300 |
 
 ## 🛠️ Technologies Used
-
-* Python
-* Dictionaries
-* While Loop
-* If-Else Statements
-* User Input
-
-## 📋 Available Movies
-
-| Movie                    | Ticket Price |
-| ------------------------ | -----------: |
-| Alpha                    |         ₹250 |
-| Dhurandar                |         ₹200 |
-| Spiderman: Brand New Day |         ₹300 |
+- Python 3
 
 ## ▶️ How to Run
 
-1. Make sure Python is installed.
-2. Download or clone this repository.
-3. Open the project folder in the terminal.
-4. Run:
+1. Download or clone this repository.
+2. Open the project folder.
+3. Run the Python file:
 
 ```bash
-python movie_ticket_booking.py
+python movie_booking.py
 ```
 
-## 💻 Example
+## 📚 Python Concepts Used
+- Dictionaries
+- Lists
+- While Loop
+- If-Else Statements
+- For Loop
+- User Input
+- List Append Method
 
-```text
-===== Movie Ticket Booking =====
-1. Alpha - ₹250
-2. Dhurandar - ₹200
-3. Spiderman: Brand New Day - ₹300
-4. Exit
-
-Select movie: 1
-You selected: Alpha
-Enter customer name: Riddhi
-Enter number of tickets: 2
-
-===== Booking Details =====
-Customer Name: Riddhi
-Movie: Alpha
-Tickets: 2
-Total Price: ₹ 500
-Booking Successful!
-```
-
-## 📚 What I Learned
-
-Through this project, I practiced:
-
-* Working with dictionaries
-* Using nested dictionaries
-* Taking user input
-* Using loops
-* Applying conditional statements
-* Performing calculations in Python
-* Building a simple real-world application
+## 🎯 Learning Outcome
+This project helped me understand how to store and manage booking details using Python dictionaries and lists. It also improved my understanding of loops, conditional statements, and basic program logic.
 
 ## 👩‍💻 Author
-
 **Riddhi Deshmukh**
-
----
-
-
