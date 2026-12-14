@@ -1,11 +1,11 @@
 # 🎬 Movie Ticket Booking System
 
-## 📌 About the Project
+##  About the Project
 The Movie Ticket Booking System is a beginner-friendly Python project that allows users to select movies, book tickets, calculate the total price, and view their booking history.
 
 It uses basic Python concepts such as dictionaries, lists, loops, conditional statements, and user input.
 
-## ✨ Features
+##  Features
 - Display available movies with ticket prices.
 - Select a movie for booking.
 - Enter customer name.
